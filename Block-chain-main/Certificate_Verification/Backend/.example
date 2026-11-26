@@ -1,0 +1,11 @@
+GEMINI_API_KEY= your gemini key
+CONTRACT_ADDRESS= your contract address  find in remix after deploy 
+PRIVATE_KEY = your private key of (0)    find this in ganache terminal
+TWILIO_SID = your twilio id
+TWILIO_AUTH_TOKEN = your twilio token
+TWILIO_PHONE = your twilio number
+SECRET_KEY= generate a secret key using Secret_key.py
+EMAIL_FROM=  your email     find the instruction in the booklet
+EMAIL_PASSWORD= your password ( generate a duplicate password)
+SMTP_SERVER= smtp.gmail.com
+SMTP_PORT=587

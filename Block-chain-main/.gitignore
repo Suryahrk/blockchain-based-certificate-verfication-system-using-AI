@@ -1,0 +1,9 @@
+.env
+**/.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+Backend/uploads/
+Backend/static/qr/
+Backend/static/ownership_report.pdf
